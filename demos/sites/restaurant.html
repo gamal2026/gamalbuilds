@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verde Kitchen — design sample</title>
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:#0f1a14;color:#f3f0e6;font:17px/1.65 system-ui,sans-serif}
+a{color:inherit;text-decoration:none}h1,h2,h3{font-family:system-ui, sans-serif;line-height:1.1}
+.w{width:min(100% - 3rem,1100px);margin:auto}
+.note{background:#f3f0e6;color:#0f1a14;font-size:.8rem;text-align:center;padding:.35rem}
+.note a{text-decoration:underline}
+header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1.4rem 0}header strong{font:700 1.4rem system-ui, sans-serif}nav{display:flex;gap:1.5rem}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;padding:3rem 0 4rem}
+.k{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:#b9d66b;font-weight:700}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);margin:1rem 0}
+.btn{display:inline-block;margin-top:1.8rem;background:#b9d66b;color:#0f1a14;padding:.8rem 1.6rem;border-radius:99px;font-weight:700}
+svg{width:100%;height:auto;border-radius:24px}
+section.o{padding:3rem 0 5rem}h2{font-size:2.2rem;margin-bottom:1.5rem}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+article{border:1px solid color-mix(in srgb,#f3f0e6 18%,transparent);border-radius:20px;padding:1.6rem}article h3{margin-bottom:.5rem}
+@media(max-width:760px){.hero,.g{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<p class="note">Design sample with fictional content · <a href="../../projects/index.html">Back to portfolio</a></p>
+<div class="w">
+<header><strong>Verde Kitchen</strong><nav><a href="#offer">Menu</a><a href="#offer">Hours</a><a href="#offer">Reserve</a></nav></header>
+<main>
+<div class="hero"><div><p class="k">Seasonal kitchen</p><h1>Fresh from the market to your table.</h1><p>A short menu that changes with the season, cooked over an open flame.</p><a class="btn" href="#offer">Reserve a table</a></div><svg viewBox="0 0 600 420" aria-hidden="true"><circle cx="300" cy="220" r="175" fill="#e9e4d4"/><circle cx="300" cy="220" r="135" fill="#f7f4ea"/><circle cx="260" cy="190" r="55" fill="#7fa046"/><circle cx="345" cy="215" r="48" fill="#d9603b"/><circle cx="280" cy="275" r="42" fill="#e7b64a"/><path d="M230 170q40-50 80-10" stroke="#3f6b2a" stroke-width="14" fill="none"/></svg></div>
+<section class="o" id="offer"><h2>This week’s menu</h2><div class="g"><article><h3>Garden bowl · $12</h3><p>Roasted vegetables, grains and herb dressing.</p></article><article><h3>Flame chicken · $18</h3><p>Lemon, garlic and charred greens.</p></article><article><h3>Citrus tart · $8</h3><p>Crisp pastry with orange cream.</p></article></div></section>
+</main>
+</div>
+</body>
+</html>

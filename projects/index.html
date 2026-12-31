@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05050f">
+  <title>Projects — Gamal</title>
+  <meta name="description" content="Revit and Autodesk plugins, AI tools, web apps, desktop software and website designs.">
+  <meta property="og:title" content="Projects — Gamal">
+  <meta property="og:description" content="Revit and Autodesk plugins, AI tools, web apps, desktop software and website designs.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../data.js" defer></script>
+  <script src="../app.js" defer></script>
+</head>
+<body data-root="../">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap nav"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">G</span><span><span class="brand-name">gamal<b>builds</b></span><span class="brand-sub">AEC · Full Stack</span></span></a><nav aria-label="Main"><a href="../index.html#about">About</a><a href="../projects/index.html" aria-current="page">Projects</a><a href="../index.html#skills">Skills</a></nav></div></header>
+  <main id="main">
+    <section class="section page-head">
+      <div class="wrap">
+        <p class="kicker">Portfolio</p>
+        <h1 class="title">All <span>projects</span></h1>
+        <p class="lead">Built projects from my engineering and software work, live demos you can try, and website design samples.</p>
+        <div style="height:2rem"></div>
+        <div class="toolbar" id="filters"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="bim" aria-pressed="false">Revit &amp; Autodesk</button><button type="button" data-filter="ai" aria-pressed="false">AI &amp; Vision</button><button type="button" data-filter="web" aria-pressed="false">Full Stack &amp; Web</button><button type="button" data-filter="desktop" aria-pressed="false">Desktop Apps</button><button type="button" data-filter="automation" aria-pressed="false">Automation &amp; Data</button><button type="button" data-filter="business" aria-pressed="false">Business / SaaS</button><button type="button" data-filter="site" aria-pressed="false">Websites</button><button type="button" data-filter="chrome" aria-pressed="false">Chrome Extension</button><button type="button" data-filter="productivity" aria-pressed="false">Productivity</button><input id="search" type="search" placeholder="Search projects" aria-label="Search projects"></div>
+        <p class="count" id="count" role="status"></p>
+        <div class="grid" id="projects"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">G</span><span><span class="brand-name">gamal<b>builds</b></span><span class="brand-sub">AEC · Full Stack</span></span></a><span>© 2026 Gamal · Available for freelance work</span></div></footer>
+  <dialog id="detail" aria-labelledby="detail-title"></dialog>
+</body>
+</html>

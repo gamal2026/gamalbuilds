@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrightPath — design sample</title>
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:#fff8ef;color:#2a1c35;font:17px/1.65 system-ui,sans-serif}
+a{color:inherit;text-decoration:none}h1,h2,h3{font-family:system-ui, sans-serif;line-height:1.1}
+.w{width:min(100% - 3rem,1100px);margin:auto}
+.note{background:#2a1c35;color:#fff8ef;font-size:.8rem;text-align:center;padding:.35rem}
+.note a{text-decoration:underline}
+header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1.4rem 0}header strong{font:700 1.4rem system-ui, sans-serif}nav{display:flex;gap:1.5rem}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;padding:3rem 0 4rem}
+.k{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:#7b3fb3;font-weight:700}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);margin:1rem 0}
+.btn{display:inline-block;margin-top:1.8rem;background:#7b3fb3;color:#fff8ef;padding:.8rem 1.6rem;border-radius:99px;font-weight:700}
+svg{width:100%;height:auto;border-radius:24px}
+section.o{padding:3rem 0 5rem}h2{font-size:2.2rem;margin-bottom:1.5rem}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+article{border:1px solid color-mix(in srgb,#2a1c35 18%,transparent);border-radius:20px;padding:1.6rem}article h3{margin-bottom:.5rem}
+@media(max-width:760px){.hero,.g{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<p class="note">Design sample with fictional content · <a href="../../projects/index.html">Back to portfolio</a></p>
+<div class="w">
+<header><strong>BrightPath</strong><nav><a href="#offer">Programmes</a><a href="#offer">Volunteer</a><a href="#offer">Donate</a></nav></header>
+<main>
+<div class="hero"><div><p class="k">Learning for everyone</p><h1>Every person deserves a way forward.</h1><p>We offer tutoring, mentoring and practical advice, built around each learner.</p><a class="btn" href="#offer">Get involved</a></div><svg viewBox="0 0 600 420" aria-hidden="true"><circle cx="300" cy="210" r="180" fill="#f1e4fb"/><circle cx="220" cy="175" r="45" fill="#7b3fb3"/><path d="M150 330q70-150 140 0z" fill="#7b3fb3"/><circle cx="380" cy="175" r="45" fill="#f29f4b"/><path d="M310 330q70-150 140 0z" fill="#f29f4b"/><path d="M265 105q35-45 70 0-5 30-35 48-30-18-35-48z" fill="#e5484d"/></svg></div>
+<section class="o" id="offer"><h2>How we help</h2><div class="g"><article><h3>One-to-one learning</h3><p>A mentor and a plan that fits.</p></article><article><h3>Befriending</h3><p>Regular contact that reduces isolation.</p></article><article><h3>Advice line</h3><p>Clear answers about study and support.</p></article></div></section>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fairway — design sample</title>
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:#eef6ef;color:#10261a;font:17px/1.65 system-ui,sans-serif}
+a{color:inherit;text-decoration:none}h1,h2,h3{font-family:system-ui, sans-serif;line-height:1.1}
+.w{width:min(100% - 3rem,1100px);margin:auto}
+.note{background:#10261a;color:#eef6ef;font-size:.8rem;text-align:center;padding:.35rem}
+.note a{text-decoration:underline}
+header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1.4rem 0}header strong{font:700 1.4rem system-ui, sans-serif}nav{display:flex;gap:1.5rem}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;padding:3rem 0 4rem}
+.k{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:#1f7a45;font-weight:700}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);margin:1rem 0}
+.btn{display:inline-block;margin-top:1.8rem;background:#1f7a45;color:#eef6ef;padding:.8rem 1.6rem;border-radius:99px;font-weight:700}
+svg{width:100%;height:auto;border-radius:24px}
+section.o{padding:3rem 0 5rem}h2{font-size:2.2rem;margin-bottom:1.5rem}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+article{border:1px solid color-mix(in srgb,#10261a 18%,transparent);border-radius:20px;padding:1.6rem}article h3{margin-bottom:.5rem}
+@media(max-width:760px){.hero,.g{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<p class="note">Design sample with fictional content · <a href="../../projects/index.html">Back to portfolio</a></p>
+<div class="w">
+<header><strong>Fairway</strong><nav><a href="#offer">Programmes</a><a href="#offer">Coaching</a><a href="#offer">Book</a></nav></header>
+<main>
+<div class="hero"><div><p class="k">Golf academy</p><h1>Play your best round yet.</h1><p>Small-group and private coaching with clear goals after every lesson.</p><a class="btn" href="#offer">Book a lesson</a></div><svg viewBox="0 0 600 420" aria-hidden="true"><rect width="600" height="420" fill="#cfe8f5"/><path d="M0 270q150-80 300 0t300 0v150H0z" fill="#5cab5f"/><path d="M0 330q200-60 400 0t200 0v90H0z" fill="#3d8b4c"/><path d="M410 300V90" stroke="#222" stroke-width="6"/><path d="M410 92l95 30-95 32z" fill="#e5484d"/><circle cx="220" cy="350" r="16" fill="#fff"/></svg></div>
+<section class="o" id="offer"><h2>Programmes</h2><div class="g"><article><h3>Beginners</h3><p>Grip, stance and your first full swing.</p></article><article><h3>Improvers</h3><p>Short game and course strategy.</p></article><article><h3>Juniors</h3><p>Friendly sessions that build confidence.</p></article></div></section>
+</main>
+</div>
+</body>
+</html>

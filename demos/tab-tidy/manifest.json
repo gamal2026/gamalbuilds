@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Tidy",
+  "version": "1.0.0",
+  "description": "Group the tabs of the current window by website, in one click.",
+  "permissions": ["tabs", "tabGroups"],
+  "action": { "default_popup": "popup.html", "default_title": "Tab Tidy" }
+}
